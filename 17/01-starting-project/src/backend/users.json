@@ -1,0 +1,26 @@
+[
+  {
+    "email": "georegxatziligos51@gmail.com",
+    "password": "123456",
+    "confirm-password": "123456",
+    "first-name": "Γιωργος",
+    "last-name": "Χατζηλιγος",
+    "role": "student",
+    "acquisition": [
+      "google"
+    ],
+    "terms": "on"
+  },
+  {
+    "email": "georegxatziligos51@gmail.com",
+    "password": "123456",
+    "confirm-password": "123456",
+    "first-name": "Γιωργος",
+    "last-name": "Χατζηλιγος",
+    "role": "student",
+    "acquisition": [
+      "friend"
+    ],
+    "terms": "on"
+  }
+]
